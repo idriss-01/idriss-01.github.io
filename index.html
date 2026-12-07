@@ -71,6 +71,22 @@
       display: inline-block; margin: 4px 5px 4px 0; padding: 4px 10px;
       border-radius: 20px; background: #e5f1f3; color: var(--navy); font-size: .88rem;
     }
+    .skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.skill-group {
+  padding: 16px;
+  border: 1px solid #dbe5e9;
+  border-radius: 10px;
+  background: var(--white);
+}
+.skill-group h4 {
+  margin: 0 0 8px;
+  color: var(--navy);
+}
     .topics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
     .topic { background: white; padding: 14px; border-radius: 9px; border: 1px solid #dbe5e9; }
     .topic strong { color: var(--teal); display: block; font-size: .85rem; }
@@ -84,6 +100,7 @@
       .hero-grid { grid-template-columns: 1fr; }
       .avatar { width: 125px; height: 125px; font-size: 2.3rem; }
       .grid { grid-template-columns: 1fr; }
+      .skill-groups { grid-template-columns: 1fr; }
       .topics { grid-template-columns: repeat(2, 1fr); }
       .lab-list { columns: 1; }
       .nav { align-items: flex-start; flex-direction: column; }
@@ -124,7 +141,7 @@
     <section id="about">
       <div class="wrap">
         <h2>About Me</h2>
-   <p class="intro">Entry-level cybersecurity analyst with practical training through completed TryHackMe and Hack The Box labs in SOC alert triage, log analysis, Windows forensics, threat intelligence, and vulnerability assessment. My marine engineering background adds a safety-first, methodical approach to monitoring, troubleshooting, and documenting issues.</p>
+   <p class="intro">I am an entry-level cybersecurity analyst working toward a role in security operations and investigation. I have completed more than 20 guided labs on TryHackMe and Hack The Box covering alert triage, log analysis, Windows forensics, web security, and threat intelligence. Before focusing on cybersecurity, I spent nearly two years in marine engineering, monitoring alarms, investigating faults, and maintaining operational logs. That experience shaped a careful approach to troubleshooting, documentation, and escalation.</p>
 <h3>Education</h3>
 <ul>
   <li><strong>Technical University of Mombasa</strong> — Diploma in Marine Engineering, 2019–2022</li>
@@ -143,12 +160,32 @@ Mombasa, Kenya | September 2023–March 2026</p>
   <li>Followed watchkeeping, emergency-drill, safety, and environmental procedures, including applicable MARPOL and SOLAS requirements.</li>
 </ul>
         <h3>Core skills</h3>
-        <span class="tag">Linux</span><span class="tag">Windows fundamentals</span>
-        <span class="tag">Python basics</span><span class="tag">Networking</span>
-        <span class="tag">Log analysis</span><span class="tag">Alert triage</span>
-        <span class="tag">Windows forensics</span><span class="tag">OWASP Top 10</span>
-        <span class="tag">Vulnerability assessment</span><span class="tag">Data protection</span>
-
+       <div class="skill-groups">
+  <div class="skill-group">
+    <h4>Systems &amp; Scripting</h4>
+    <span class="tag">Linux</span><span class="tag">Windows fundamentals</span><span class="tag">Python basics</span>
+  </div>
+  <div class="skill-group">
+    <h4>Networking &amp; Packet Analysis</h4>
+    <span class="tag">TCP/IP</span><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">Network scanning</span><span class="tag">Wireshark</span><span class="tag">tcpdump</span><span class="tag">macof</span>
+  </div>
+  <div class="skill-group">
+    <h4>SOC, Forensics &amp; Log Analysis</h4>
+    <span class="tag">Alert triage</span><span class="tag">Log analysis</span><span class="tag">Event timelines and correlation</span><span class="tag">Windows forensics fundamentals</span><span class="tag">Introductory malware analysis</span><span class="tag">Splunk (introductory)</span><span class="tag">Plaso (introductory)</span><span class="tag">Linux CLI log review</span>
+  </div>
+  <div class="skill-group">
+    <h4>Web, Vulnerability &amp; Wireless Security</h4>
+    <span class="tag">OWASP Top 10 (2025)</span><span class="tag">SQL injection fundamentals</span><span class="tag">Vulnerability assessment</span><span class="tag">Metasploit Framework</span><span class="tag">ffuf</span><span class="tag">Aircrack-ng</span><span class="tag">Hashcat</span>
+  </div>
+  <div class="skill-group">
+    <h4>Threat Intelligence</h4>
+    <span class="tag">UrlScan.io</span><span class="tag">Abuse.ch</span><span class="tag">PhishTool</span>
+  </div>
+  <div class="skill-group">
+    <h4>Identity &amp; Data Protection</h4>
+    <span class="tag">IAM and access-control fundamentals</span><span class="tag">GDPR</span><span class="tag">Data mapping</span><span class="tag">DPIA</span><span class="tag">ROPA</span><span class="tag">DSAR workflows</span><span class="tag">Secure data handling</span>
+  </div>
+</div>
         <h3 style="margin-top:28px">Training and certifications</h3>
         <ul>
           <li>Data Protection Officer Training — Privalex Academy, 2025</li>
